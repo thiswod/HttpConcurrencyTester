@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="WodToolKit" Version="1.0.0.2" />
+    <PackageReference Include="WodToolKit" Version="1.0.1.4" />
   </ItemGroup>
 
 </Project>
